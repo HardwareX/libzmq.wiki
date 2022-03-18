@@ -5,6 +5,13 @@ root@SenseHub:~/libzmq-4.2.4# ./configure --prefix=`pwd`/install
 root@SenseHub:~/libzmq-4.2.4# make install
 ```
 
+## Build with DRAFT
+```bash
+root@SenseHub:~/libzmq-4.2.4# ./autogen.sh
+root@SenseHub:~/libzmq-4.2.4# ./configure --prefix=`pwd`/install --enable-drafts
+root@SenseHub:~/libzmq-4.2.4# make install
+```
+
 ## Build with PGM
 ```bash
 root@SenseHub:~/libzmq-4.2.4# sudo apt-get install libpgm-dev
